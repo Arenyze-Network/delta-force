@@ -1,0 +1,71 @@
+{
+  "name": "@arenyze/delta-force",
+  "version": "0.2.0",
+  "description": "Official Arenyze SDK for the Delta Force API: player profiles and stats, auction-house item prices and price history, market movers, leaderboards, operators, maps, and signed webhook events for price changes.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js",
+      "require": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "src/",
+    "index.d.ts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "typecheck": "node node_modules/typescript/lib/tsc.js -p tsconfig.json --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arenyze-Network/delta-force.git"
+  },
+  "homepage": "https://docs.arenyze.com/",
+  "bugs": {
+    "url": "https://github.com/Arenyze-Network/delta-force/issues"
+  },
+  "funding": "https://buymeacoffee.com/mazeor",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "arenyze",
+    "delta-force",
+    "deltaforce",
+    "delta force",
+    "delta-force-api",
+    "delta-force-sdk",
+    "delta-force-market",
+    "delta-force-prices",
+    "delta-force-tracker",
+    "extraction-shooter",
+    "auction-house",
+    "item-prices",
+    "price-history",
+    "player-stats",
+    "leaderboard",
+    "webhooks",
+    "gaming-api",
+    "api",
+    "sdk",
+    "api-client"
+  ],
+  "author": "mazeor",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "eslint": "^10.7.0",
+    "typescript": "^7.0.2"
+  }
+}
